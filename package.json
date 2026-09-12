@@ -1,0 +1,22 @@
+{
+  "name": "iafpp-paramedical",
+  "version": "1.0.0",
+  "description": "Institut Africain de Formation Paramédicale - Full Stack Web Application",
+  "scripts": {
+    "start": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "npm run start --prefix backend",
+    "server:dev": "npm run dev --prefix backend",
+    "client": "npm run dev --prefix frontend",
+    "dev": "concurrently \"npm run server:dev\" \"npm run client\"",
+    "seed": "npm run seed --prefix backend",
+    "build": "npm run build --prefix frontend",
+    "install:all": "npm install && npm install --prefix backend && npm install --prefix frontend"
+  },
+  "keywords": ["paramedical", "morocco", "nursing", "institute", "iafpp"],
+  "author": "IAFPP",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
+
