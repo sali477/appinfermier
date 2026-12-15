@@ -1,0 +1,5 @@
+node_modules/
+.env
+.initial-credentials.json
+.initial-credentials.txt
+dist/
